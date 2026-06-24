@@ -5,7 +5,6 @@ namespace: monitoring-production
 
 resources:
   - app-volumes.yaml
-  - postgres-volumes.yaml
   - ../../base
   - namespace.yaml
   - config-patch.yaml
@@ -13,6 +12,10 @@ resources:
 # Add production-specific patches here
 patches:
   - path: ingress-patch.yaml
+  - path: redis-managed-delete-service.yaml
+  - path: redis-managed-delete-deployment.yaml
+  - path: postgres-managed-delete-service.yaml
+  - path: postgres-managed-delete-deployment.yaml
   - path: deployment-patch.yaml
 
 images:

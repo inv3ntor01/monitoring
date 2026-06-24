@@ -7,6 +7,7 @@
     "phpVersion": "8.5",
     "os": "alpine",
     "email": "email@example.com",
+    "localTld": null,
     "additionalExtensions": [],
     "features": [
         "octane",
@@ -45,14 +46,23 @@
             "registry": null,
             "sharedStorage": false,
             "resources": [],
-            "offline": false
+            "offline": false,
+            "tunnel": null
         },
         "production": {
             "ingress": null,
             "strategy": null,
-            "managed": [],
-            "plex": [],
-            "hosts": [],
+            "managed": [
+                "postgres",
+                "redis"
+            ],
+            "plex": [
+                "postgres",
+                "redis"
+            ],
+            "hosts": {
+                "web": "writeups.vbtechsolutions.site"
+            },
             "addFeatures": [],
             "excludeFeatures": [],
             "namespace": null,
@@ -66,7 +76,8 @@
             "registry": null,
             "sharedStorage": false,
             "resources": [],
-            "offline": false
+            "offline": false,
+            "tunnel": null
         }
     },
     "githubActions": true,
