@@ -42,3 +42,5 @@ frankenphp-worker.php
 
 # LaraKube teammate credentials — never commit these
 *.kubeconfig
+
+.env.*
