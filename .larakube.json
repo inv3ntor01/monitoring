@@ -77,6 +77,35 @@
             "sharedStorage": false,
             "resources": [],
             "offline": false,
+            "tunnel": {
+                "provider": "cloudflare"
+            }
+        },
+        "staging": {
+            "ingress": "traefik",
+            "strategy": null,
+            "managed": [],
+            "plex": [],
+            "hosts": {
+                "web": "writeups-staging.vbtechsolutions.site"
+            },
+            "addFeatures": [],
+            "excludeFeatures": [],
+            "namespace": null,
+            "serviceAccount": null,
+            "serviceAccountAnnotations": [],
+            "imagePullSecret": null,
+            "omitImagePullSecret": false,
+            "ingressAnnotations": [],
+            "storageClass": null,
+            "certManagerIssuer": null,
+            "registry": {
+                "provider": "ghcr",
+                "image": "inv3ntor01/monitoring"
+            },
+            "sharedStorage": false,
+            "resources": [],
+            "offline": false,
             "tunnel": null
         }
     },
