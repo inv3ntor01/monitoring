@@ -84,8 +84,14 @@
         "staging": {
             "ingress": "traefik",
             "strategy": null,
-            "managed": [],
-            "plex": [],
+            "managed": [
+                "postgres",
+                "redis"
+            ],
+            "plex": [
+                "postgres",
+                "redis"
+            ],
             "hosts": {
                 "web": "writeups-staging.vbtechsolutions.site"
             },
